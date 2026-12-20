@@ -1,0 +1,54 @@
+<div align="center">
+
+# Kashif
+
+**Founder & CEO at [Clay](https://www.clayhug.com/)** · Building personal robots, AI operating systems & robot pets.
+
+[![Website](https://img.shields.io/badge/kashifye.site-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://kashifye.site/)
+[![Clay](https://img.shields.io/badge/Clay-0f172a?style=flat-square&logo=robotframework&logoColor=white)](https://www.clayhug.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kashifye/)
+[![X](https://img.shields.io/badge/@kashifye-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/kashifye)
+[![Email](https://img.shields.io/badge/founder@clayhug.com-444444?style=flat-square&logo=gmail&logoColor=white)](mailto:founder@clayhug.com)
+
+</div>
+
+---
+
+### What I'm Building
+
+I'm the founder & CEO of **[Clay](https://www.clayhug.com/)**. We're building **personal robots**, the **AI operating systems** that run them, and **robot pets** for everyday homes—designed to be local-first, private, genuinely useful, and built for the real world rather than just a screen.
+
+> *Personal robots will be the largest consumer product category ever made. Every home will have one. It will know you, help you, and keep you company—in the real world.*
+
+We're hiring across **hardware, software, AI, and design**. Reach out at [founder@clayhug.com](mailto:founder@clayhug.com).
+
+---
+
+### Featured Live Projects
+
+| Project | What it is | Stack | Live Demo |
+| :--- | :--- | :--- | :--- |
+| **[know-your-candidate-india](https://github.com/kashifye/know-your-candidate-india)** | Non-partisan transparency app for all 543 Indian 18th Lok Sabha constituencies—affidavits, assets, parliamentary activity, MP comparisons & RTI generator | Next.js · TypeScript · Prisma | [Live →](https://scratch-2026-11-01-4562e4.vercel.app) |
+| **[nbody-universe](https://github.com/kashifye/nbody-universe)** | Interactive 3D gravity sandbox with presets, "What if?" scenarios, and shareable URL-hash simulations | Three.js · HTML · Flask | [Live →](https://kashifye.github.io/nbody-universe/) |
+| **[dalal_street_journal](https://github.com/kashifye/dalal_street_journal)** | Minimalist, serif-forward long-form news app covering Indian finance, AI tech & pharma | HTML · CSS · JavaScript | [Live →](https://dalalstreetjournal.vercel.app) |
+| **[roomops-demo](https://github.com/kashifye/roomops-demo)** | Clickable hotel operations prototype streamlining housekeeping-to-reception room handoffs | HTML · CSS · JS | [Live →](https://roomops-demo.vercel.app) |
+| **[blur-notes](https://github.com/kashifye/blur-notes)** | Distraction-free minimalist note-taking web app backed by Supabase | JavaScript · Supabase | [Live →](https://blur-notes.vercel.app) |
+| **[wearkapdy](https://github.com/kashifye/wearkapdy)** | Concept landing experience for a screenless smart-clothing operating system | HTML · CSS | [Live →](https://wearkapdy.vercel.app) |
+
+---
+
+### Focus & Stack
+
+- **Domains:** Embodied AI · Personal Robotics · Local-First AI OS · Web Interfaces & Rapid Prototyping
+- **Tools:** `TypeScript` `JavaScript` `Next.js` `React` `Python` `Three.js` `Prisma` `Supabase` `HTML/CSS`
+
+---
+
+### GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kashifye&show_icons=true&hide_border=true&theme=transparent&title_color=111827&text_color=4b5563&icon_color=111827" alt="Kashif GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kashifye&layout=compact&hide_border=true&theme=transparent&title_color=111827&text_color=4b5563" alt="Top Languages" />
+
+</div>
