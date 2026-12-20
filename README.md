@@ -22,6 +22,16 @@
 
 ---
 
+### Free Zero-BS Web Tools (Live on Vercel)
+
+| Tool | What bottleneck it kills | Live App |
+| :--- | :--- | :--- |
+| **[25 Free Tools Hub](https://github.com/kashifye/tools)** | 25 offline-ready Mind, Money, Study & Dev utilities — zero login, zero ads | [Open →](https://kashifye-tools.vercel.app) |
+| **[unstuck](https://github.com/kashifye/unstuck)** | 60-second doomscroll & executive-freeze breaker (physiological sigh + 2-min step + brown noise) | [Open →](https://kashifye-unstuck.vercel.app) |
+| **[spendpause](https://github.com/kashifye/spendpause)** | Impulse buy reality check (hours of life worked, 10y compounding & 48h cooling-off lock) | [Open →](https://kashifye-spendpause.vercel.app) |
+
+---
+
 ### What I'm Building
 
 I'm the founder & CEO of **[Clay](https://www.clayhug.com/)**. We're building **personal robots**, the **AI operating systems** that run them, and **robot pets** for everyday homes—designed to be local-first, private, genuinely useful, and built for the real world rather than just a screen.
@@ -48,7 +58,7 @@ We're hiring across **hardware, software, AI, and design**. Reach out at [founde
 
 ### Focus & Stack
 
-- **Domains:** Embodied AI · Personal Robotics · Physics Simulation · Local-First AI OS · Web Tools
+- **Domains:** Embodied AI · Personal Robotics · Physics Simulation · Local-First AI OS · Free Web Tools
 - **Tools:** `TypeScript` `JavaScript` `Next.js` `React` `Python` `MuJoCo` `Three.js` `Prisma` `Supabase` `HTML/CSS`
 
 ---
