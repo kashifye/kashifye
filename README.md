@@ -26,7 +26,7 @@
 
 | App | What it is | Live URL |
 | :--- | :--- | :--- |
-| **[100 Free 3D Games Arcade](https://github.com/kashifye/arcade)** | 100 instant-play Three.js WebGL games (10 genres × 10 worlds), direct `/play/<slug>` URLs & local high scores | [Play →](https://kashifye-arcade.vercel.app) |
+| **[10 Unique 3D Games Arcade](https://github.com/kashifye/arcade)** | 10 distinct Three.js WebGL games — zero reskins, each with 10 switchable live themes, PBR textures & sky shaders | [Play →](https://kashifye-arcade.vercel.app) |
 | **[25 Free Utility Tools](https://github.com/kashifye/tools)** | 25 most-Googled tools with individual SEO URLs (`/tools/<slug>/`), `sitemap.xml`, zero login | [Open →](https://kashifye-tools.vercel.app) |
 | **[unstuck](https://github.com/kashifye/unstuck)** | 60-second doomscroll & executive-freeze breaker (physiological sigh + 2-min step + brown noise) | [Open →](https://kashifye-unstuck.vercel.app) |
 | **[spendpause](https://github.com/kashifye/spendpause)** | Impulse buy reality check (hours of life worked, 10y compounding & 48h cooling-off lock) | [Open →](https://kashifye-spendpause.vercel.app) |
