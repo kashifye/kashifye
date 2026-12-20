@@ -22,11 +22,12 @@
 
 ---
 
-### Free Zero-BS Web Tools (Live on Vercel)
+### Free Live Web Apps & 3D Arcade (Vercel)
 
-| Tool | What bottleneck it kills | Live App |
+| App | What it is | Live URL |
 | :--- | :--- | :--- |
-| **[25 Free Tools Hub](https://github.com/kashifye/tools)** | 25 offline-ready Mind, Money, Study & Dev utilities — zero login, zero ads | [Open →](https://kashifye-tools.vercel.app) |
+| **[100 Free 3D Games Arcade](https://github.com/kashifye/arcade)** | 100 instant-play Three.js WebGL games (10 genres × 10 worlds), direct `/play/<slug>` URLs & local high scores | [Play →](https://kashifye-arcade.vercel.app) |
+| **[25 Free Utility Tools](https://github.com/kashifye/tools)** | 25 most-Googled tools with individual SEO URLs (`/tools/<slug>/`), `sitemap.xml`, zero login | [Open →](https://kashifye-tools.vercel.app) |
 | **[unstuck](https://github.com/kashifye/unstuck)** | 60-second doomscroll & executive-freeze breaker (physiological sigh + 2-min step + brown noise) | [Open →](https://kashifye-unstuck.vercel.app) |
 | **[spendpause](https://github.com/kashifye/spendpause)** | Impulse buy reality check (hours of life worked, 10y compounding & 48h cooling-off lock) | [Open →](https://kashifye-spendpause.vercel.app) |
 
@@ -58,7 +59,7 @@ We're hiring across **hardware, software, AI, and design**. Reach out at [founde
 
 ### Focus & Stack
 
-- **Domains:** Embodied AI · Personal Robotics · Physics Simulation · Local-First AI OS · Free Web Tools
+- **Domains:** Embodied AI · Personal Robotics · Physics Simulation · Local-First AI OS · WebGL & Free Web Tools
 - **Tools:** `TypeScript` `JavaScript` `Next.js` `React` `Python` `MuJoCo` `Three.js` `Prisma` `Supabase` `HTML/CSS`
 
 ---
