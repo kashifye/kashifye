@@ -6,11 +6,19 @@
 
 [![Website](https://img.shields.io/badge/kashifye.site-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://kashifye.site/)
 [![Clay](https://img.shields.io/badge/Clay-0f172a?style=flat-square&logo=robotframework&logoColor=white)](https://www.clayhug.com/)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=000)](https://huggingface.co/Kashifye)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kashifye/)
 [![X](https://img.shields.io/badge/@kashifye-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/kashifye)
 [![Email](https://img.shields.io/badge/founder@clayhug.com-444444?style=flat-square&logo=gmail&logoColor=white)](mailto:founder@clayhug.com)
 
 </div>
+
+---
+
+### Featured Flagship — Clay v1 Simulator
+
+> **[Launch Clay v1 Simulator in your browser →](https://huggingface.co/spaces/Kashifye/clay-sim)**  
+> Soft wheeled home robot running **MuJoCo physics in the browser** (Apache 2.0 · zero install · GLB/URDF/STL meshes + interactive kitchen scene).
 
 ---
 
@@ -28,7 +36,8 @@ We're hiring across **hardware, software, AI, and design**. Reach out at [founde
 
 | Project | What it is | Stack | Live Demo |
 | :--- | :--- | :--- | :--- |
-| **[know-your-candidate-india](https://github.com/kashifye/know-your-candidate-india)** | Non-partisan transparency app for all 543 Indian 18th Lok Sabha constituencies—affidavits, assets, parliamentary activity, MP comparisons & RTI generator | Next.js · TypeScript · Prisma | [Live →](https://scratch-2026-11-01-4562e4.vercel.app) |
+| **[Clay v1 Simulator](https://huggingface.co/spaces/Kashifye/clay-sim)** | Soft wheeled home robot — interactive MuJoCo simulation in the browser | MuJoCo · Web · URDF/GLB | [Launch →](https://huggingface.co/spaces/Kashifye/clay-sim) |
+| **[know-your-candidate-india](https://github.com/kashifye/know-your-candidate-india)** | Non-partisan transparency app for all 543 Indian 18th Lok Sabha constituencies—affidavits, parliamentary activity, MP comparisons & RTI generator | Next.js · TypeScript · Prisma | [Live →](https://scratch-2026-11-01-4562e4.vercel.app) |
 | **[nbody-universe](https://github.com/kashifye/nbody-universe)** | Interactive 3D gravity sandbox with presets, "What if?" scenarios, and shareable URL-hash simulations | Three.js · HTML · Flask | [Live →](https://kashifye.github.io/nbody-universe/) |
 | **[dalal_street_journal](https://github.com/kashifye/dalal_street_journal)** | Minimalist, serif-forward long-form news app covering Indian finance, AI tech & pharma | HTML · CSS · JavaScript | [Live →](https://dalalstreetjournal.vercel.app) |
 | **[roomops-demo](https://github.com/kashifye/roomops-demo)** | Clickable hotel operations prototype streamlining housekeeping-to-reception room handoffs | HTML · CSS · JS | [Live →](https://roomops-demo.vercel.app) |
@@ -39,8 +48,8 @@ We're hiring across **hardware, software, AI, and design**. Reach out at [founde
 
 ### Focus & Stack
 
-- **Domains:** Embodied AI · Personal Robotics · Local-First AI OS · Web Interfaces & Rapid Prototyping
-- **Tools:** `TypeScript` `JavaScript` `Next.js` `React` `Python` `Three.js` `Prisma` `Supabase` `HTML/CSS`
+- **Domains:** Embodied AI · Personal Robotics · Physics Simulation · Local-First AI OS · Web Tools
+- **Tools:** `TypeScript` `JavaScript` `Next.js` `React` `Python` `MuJoCo` `Three.js` `Prisma` `Supabase` `HTML/CSS`
 
 ---
 
